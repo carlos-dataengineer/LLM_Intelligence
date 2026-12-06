@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="470" rx="20" fill="#0f172a"/>
+  <text x="600" y="50" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">Pedido: "corrija o bug do e-mail vazio no cadastro"</text>
+  <!-- antes -->
+  <rect x="40" y="80" width="545" height="350" rx="14" fill="#1e1b2e" stroke="#f87171" stroke-width="2"/>
+  <text x="62" y="118" font-size="22" font-weight="700" fill="#fca5a5">❌ Sem regras</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="15">
+    <text x="62" y="160" fill="#86efac">+ class ValidatorFactory: ...</text>
+    <text x="62" y="186" fill="#86efac">+ class EmailValidationStrategy: ...</text>
+    <text x="62" y="212" fill="#fca5a5">- # comentário antigo (apagado)</text>
+    <text x="62" y="238" fill="#86efac">+ aspas trocadas em 40 linhas</text>
+    <text x="62" y="264" fill="#86efac">+ config.yaml de validação</text>
+    <text x="62" y="290" fill="#86efac">+ suporte a 12 idiomas</text>
+  </g>
+  <text x="62" y="345" font-size="18" fill="#e2e8f0">📄 7 arquivos · +312 / −58 linhas</text>
+  <text x="62" y="375" font-size="18" fill="#e2e8f0">🔍 Revisão difícil, risco alto</text>
+  <text x="62" y="405" font-size="18" fill="#e2e8f0">❓ Nenhuma pergunta feita</text>
+  <!-- depois -->
+  <rect x="615" y="80" width="545" height="350" rx="14" fill="#0f2a1f" stroke="#34d399" stroke-width="2"/>
+  <text x="637" y="118" font-size="22" font-weight="700" fill="#6ee7b7">✅ Com LLM_Intelligence</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="15">
+    <text x="637" y="160" fill="#cbd5e1"> &#160;def cadastrar(email):</text>
+    <text x="637" y="186" fill="#86efac">+&#160;&#160;&#160;&#160;&#160;if not email.strip():</text>
+    <text x="637" y="212" fill="#86efac">+&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;raise ValueError("vazio")</text>
+    <text x="637" y="238" fill="#cbd5e1"> &#160;&#160;&#160;&#160;&#160;...</text>
+    <text x="637" y="264" fill="#86efac">+&#160;def test_email_vazio(): ...</text>
+  </g>
+  <text x="637" y="345" font-size="18" fill="#e2e8f0">📄 2 arquivos · +6 linhas</text>
+  <text x="637" y="375" font-size="18" fill="#e2e8f0">🧪 Teste reproduz o bug e passa</text>
+  <text x="637" y="405" font-size="18" fill="#e2e8f0">💬 "Só strip() ou validar formato?"</text>
+</svg>

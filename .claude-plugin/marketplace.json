@@ -1,0 +1,24 @@
+{
+  "name": "llm-intelligence",
+  "id": "llm-intelligence",
+  "owner": {
+    "name": "carlos-dataengineer"
+  },
+  "metadata": {
+    "description": "LLM_Intelligence: diretrizes de comportamento para reduzir erros comuns de IAs ao programar",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "llm-intelligence",
+      "source": "./",
+      "description": "Pensar antes de programar, simplicidade primeiro, mudanças cirúrgicas e execução guiada por objetivo",
+      "version": "0.1.0",
+      "author": {
+        "name": "carlos-dataengineer"
+      },
+      "keywords": ["guidelines", "best-practices", "coding", "claude-code"],
+      "category": "workflow"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "llm-intelligence",
+  "description": "LLM_Intelligence: diretrizes de comportamento para reduzir erros comuns de IAs ao programar",
+  "version": "0.1.0",
+  "author": {
+    "name": "carlos-dataengineer"
+  },
+  "license": "MIT",
+  "keywords": ["guidelines", "best-practices", "coding", "claude-code"],
+  "skills": ["./skills/llm-intelligence"]
+}
