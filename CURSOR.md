@@ -1,19 +1,23 @@
-# Usando o LLM_Intelligence no Cursor
+# Usando no Cursor
 
-O projeto traz uma **regra de projeto do Cursor** para que as diretrizes valham automaticamente.
+O repositório já vem com uma regra de projeto do Cursor, então as mesmas diretrizes valem quando você abre a pasta nele.
 
 ## Neste repositório
 
-1. Abra a pasta no Cursor.
-2. A regra [`.cursor/rules/llm-intelligence.mdc`](.cursor/rules/llm-intelligence.mdc) já vem com `alwaysApply: true`, sem instalação extra.
-3. Confira em **Settings → Rules**: `llm-intelligence` deve aparecer na lista.
+Basta abrir a pasta no Cursor. A regra fica em [`.cursor/rules/llm-intelligence.mdc`](.cursor/rules/llm-intelligence.mdc) com `alwaysApply: true`, então não precisa configurar nada. Se quiser conferir, ela aparece em **Settings → Rules** com o nome `llm-intelligence`.
 
 ## Em outro projeto
 
-- **Cursor:** copie `.cursor/rules/llm-intelligence.mdc` para a pasta `.cursor/rules/` do outro projeto.
-- **Outras ferramentas:** copie o [`CLAUDE.md`](CLAUDE.md) para a raiz do projeto (ou junte com as instruções que já existem).
-- **Skill pessoal:** use [`skills/llm-intelligence/SKILL.md`](skills/llm-intelligence/SKILL.md).
+Copie o arquivo `.cursor/rules/llm-intelligence.mdc` para a pasta `.cursor/rules/` do projeto (crie as pastas se não existirem). Se o projeto já tiver regras próprias, pode manter as duas ou juntar num arquivo só.
 
-## Para quem contribui
+Se a ferramenta que você usa só lê um arquivo de instruções na raiz, copie o [`CLAUDE.md`](CLAUDE.md).
 
-Ao mudar as regras, mantenha sincronizados o [`CLAUDE.md`](CLAUDE.md), o [`.cursor/rules/llm-intelligence.mdc`](.cursor/rules/llm-intelligence.mdc) e o [`skills/llm-intelligence/SKILL.md`](skills/llm-intelligence/SKILL.md).
+Também dá para usar como skill pessoal: o conteúdo está em [`skills/llm-intelligence/SKILL.md`](skills/llm-intelligence/SKILL.md). Copie ou crie um link dele na pasta onde você guarda suas skills.
+
+## Diferença entre Claude Code e Cursor
+
+O Claude Code usa o plugin ou o `CLAUDE.md`. O Cursor não lê nenhum dos dois por padrão, por isso a regra em `.cursor/rules/` existe separada.
+
+## Se for alterar as regras
+
+Mantenha os três arquivos iguais: [`CLAUDE.md`](CLAUDE.md), [`.cursor/rules/llm-intelligence.mdc`](.cursor/rules/llm-intelligence.mdc) e [`skills/llm-intelligence/SKILL.md`](skills/llm-intelligence/SKILL.md).
